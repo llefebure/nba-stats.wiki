@@ -1,1 +1,1 @@
-This wiki documents how the package works.
+This wiki describes how the package works.
