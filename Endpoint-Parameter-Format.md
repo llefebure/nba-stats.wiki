@@ -1,13 +1,20 @@
 This page contains info on how to what the parameters mean and how to properly format them.
 
-### Season
+### IsOnlyCurrentSeason
+* "0"
+* "1"
 
-Valid formats are "2014-15", "2015-16", etc.
+### LeagueID
+* "00"
 
 ### PerMode
 
 * "PerGame"
 * "Totals"
+
+### Season
+
+Valid formats are "2014-15", "2015-16", etc.
 
 ### SeasonType
 
