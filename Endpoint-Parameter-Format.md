@@ -18,7 +18,7 @@ Valid formats are "2014-15", "2015-16", etc.
 
 ### SeasonType
 
-* "Regular Season"
-* "Pre Season"
+* "Regular+Season"
+* "Pre+Season"
 * "Playoffs"
-* "All Star"
+* "All+Star"
