@@ -4,19 +4,19 @@ This page gives an overview of the data retrieval capabilities of this package. 
 
 This function retrieves a generic data source. You pass in as arguments a data source and a list of the required parameters. The helper functions below show how to fill in these arguments.
 
-#### searchEndpoints(pattern = ".")
+###### searchEndpoints(pattern = ".")
 
 This function lets you browse the available data sources that can be retrieved with getGenericData.
 
-#### getEndpointParams(endpoint)
+###### getEndpointParams(endpoint)
 
 This function gives you the required parameters for a specific data source that must be passed to getGenericData. Note that once you have the list of required parameters, you must specify values for these parameters when making the call to getGenericData. For example, one parameter is "Season", so you need to specify which season you're interested in. See the wiki page for Endpoint Parameter Format for more information on this.
 
-#### getIDMappings
+###### getIDMappings
 
 Two common parameters are "PlayerID" and "TeamID". These are integers identifying unique teams and players. This function returns a mapping between player and team ID's to player and team names.
 
-#### searchIDMappings
+###### searchIDMappings
 
 This function is a convenient wrapper for searching the mapping returned by getIDMappings. For example, you can use this function to quickly get the ID for your favorite team. 
 
