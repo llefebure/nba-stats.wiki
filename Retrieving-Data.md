@@ -1,5 +1,6 @@
-This page describes how to retrieve data with this package. There are two functions for retrieving data:
+There are two functions for retrieving data in this package:
 
 * getGenericData(endpoint, params = list())
+** This lets you.
 
 * getPlayerTrackingData(year, type = NULL)
