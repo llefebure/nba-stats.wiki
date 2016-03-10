@@ -4,11 +4,11 @@ This page gives an overview of the data retrieval capabilities of this package. 
 
 This function retrieves a generic data source. You pass in as arguments a data source and a list of the required parameters. The helper functions below show how to fill in these arguments.
 
-###### searchEndpoints(pattern = ".")
+###### searchEndpoints
 
 This function lets you browse the available data sources that can be retrieved with getGenericData.
 
-###### getEndpointParams(endpoint)
+###### getEndpointParams
 
 This function gives you the required parameters for a specific data source that must be passed to getGenericData. Note that once you have the list of required parameters, you must specify values for these parameters when making the call to getGenericData. For example, one parameter is "Season", so you need to specify which season you're interested in. See the wiki page for Endpoint Parameter Format for more information on this.
 
