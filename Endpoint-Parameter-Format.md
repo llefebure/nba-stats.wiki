@@ -12,6 +12,10 @@ This page contains info on how to what the parameters mean and how to properly f
 * "PerGame"
 * "Totals"
 
+### PlayerID
+
+Use the `searchIDMappings` function.
+
 ### Season
 
 Valid formats are "2014-15", "2015-16", etc.
@@ -22,3 +26,7 @@ Valid formats are "2014-15", "2015-16", etc.
 * "Pre+Season"
 * "Playoffs"
 * "All+Star"
+
+### TeamID
+
+Use the `searchIDMappings` function.
