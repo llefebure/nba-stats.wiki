@@ -1,4 +1,4 @@
-This page gives an overview of the data retrieval capabilities of this package. For the finer details on how to call these functions, refer to the documentation within the package. There are two functions for retrieving data in this package.
+This page gives an overview of the data retrieval capabilities of this package. For the finer details on how to call these functions, refer to the documentation within the package. Also see the package vignettes for more information (`browseVignettes("rNBA")`). There are two functions for retrieving data in this package.
 
 ### getGenericData
 
