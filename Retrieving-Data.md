@@ -18,7 +18,7 @@ Two common parameters are "PlayerID" and "TeamID". These are integers identifyin
 
 ###### searchIDMappings
 
-This function is a convenient wrapper for searching the mapping returned by getIDMappings. For example, you can use this function to quickly get the ID for your favorite team. 
+This function is a convenient wrapper for searching the mapping returned by getIDMappings. For example, you can use this function to quickly get the ID for your favorite team or player. 
 
 ### getPlayerTrackingData
 
