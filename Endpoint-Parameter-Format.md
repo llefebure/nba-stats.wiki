@@ -1,4 +1,4 @@
-This page contains info on how to what the parameters mean and how to properly format them.
+This page contains info on what the parameters mean and how to properly format them. Sometimes, parameters may seem obscure and not necessary. In these cases, providing a value of "" often works fine.
 
 ### IsOnlyCurrentSeason
 * "0"
